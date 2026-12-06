@@ -24,9 +24,15 @@ Wootton, R.J. & **Smith, C.** (2015) *Reproductive Biology of Teleost Fishes*. B
 
 ***Papers***
 
-**Smith, C.** (2026) Density-dependent interference reduces territorial male success in bitterling. *Behavioral Ecology* (accepted)
+Zięba, G., Szczerkowska-Majchrzak, E., Żegota, D. & **Smith, C.** (2027) Environmental drivers of habitat occupancy and ecotype divergence in an adaptive radiation of the three-spined stickleback. *Biology Letters* (accepted)
 
-**Smith, C.**, Szczerkowska-Majchrzak, E. & Zięba, G. (2026). The role of female reproductive fluid in mediating reproductive isolation between ecotypes of the three-spined stickleback. *Zoological Letters* doi.org/10.1186/s40851-026-00274-7.
+Halabowski, D., **Smith, C.**, Zięba, G., Pyrzanowski, K, Lipińska, A., Grabowska, J. & Reichard, M. (2027) No evidence for an effect of predator cues on spawning decisions in the European bitterling. *Behavioral Ecology & Sociobiology*  (accepted)
+
+Lechowski, Ł., Błońska, D., Jażdżewska, I., Janic, B., Bartnik, A., Będkowski, K., Jaskulski, M., Jasion-Krzysztofik, A., Kruk, A. & **Smith, C.** (2026). Geographically derived indicators of rheophilic fish occurrence and river health: A Bayesian joint species distribution modelling approach. *Ecological Informatics*, 104183.
+
+**Smith, C.** (2026) Density-dependent interference reduces territorial male success in bitterling. *Behavioral Ecology* DOI 10.1093/beheco/arag149
+
+**Smith, C.**, Szczerkowska-Majchrzak, E. & Zięba, G. (2026). The role of female reproductive fluid in mediating reproductive isolation between ecotypes of the three-spined stickleback. *Zoological Letters* 12, 17.
 
 Marszał, L., **Smith, C.**, Janic, B., Halabowski, D., Pietraszewski, D., Pyrzanowski, K., Tybulczuk, S., Zięba, G. & Kotusz, J. (2026) Impact of a major flood event on riverine fish community composition. *Journal of Environmental Management* 415, 130726.
 
